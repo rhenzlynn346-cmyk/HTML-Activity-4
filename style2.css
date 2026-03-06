@@ -1,0 +1,38 @@
+body
+{
+    margin: 19px;
+    background-color: rgba(97. 110, 119, 0.644);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+table
+{
+
+    border-collapse: collapse;
+    width: 65%;
+    margin: auto;
+}
+th, td
+{
+    border: 1px solid #251f1f;
+    padding: 10px
+    text-align: center;
+}
+th
+{
+    background-color: rgba(170, 135, 20, 0, 575);
+}
+tfoot
+{
+text-align: center;
+background-color: rgb(110, 162, 172);
+}
+header{
+    text-align: center;
+}
+h2{
+    text-align: justify;
+}
+h3,h4
+{
+    text-align: center;
+}
